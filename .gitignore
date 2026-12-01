@@ -1,0 +1,38 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Dataset - do not upload
+data/raw/
+data/processed/selected_images/
+data/processed/test_images/
+
+# Large trained model files
+models/*.pth
+models/*.pt
+models/*.onnx
+
+# Generated results
+results/
+
+# Dataset split files
+data/processed/splits/
